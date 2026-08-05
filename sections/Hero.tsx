@@ -1,31 +1,35 @@
 export default function Hero() {
   return (
-    <section
-      id="hero"
-      className="flex items-center justify-center px-6 py-28 text-white"
-    >
-      <div className="mb-12 max-w-6xl text-center">
-        <p className="mb-4 text-sm uppercase tracking-[0.3em] text-gray-500">
-          Software Engineer
-        </p>
-
-        <h1 className="text-5xl font-black leading-tight md:text-7xl">
-          Building intelligent applications with AI and modern web technologies.
-        </h1>
-
-        <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-gray-400">
-          I build AI-powered products and intelligent systems using Python and LLM integration. With a strong backend foundation, I specialize in designing and developing AI chatbots, event-driven architectures, and database management. I am passionate about leveraging cutting-edge technologies to create innovative solutions that drive impact.  
-        </p>
-
-        <div className="mt-10 flex justify-center gap-4">
-          <button className="rounded-2xl bg-white px-6 py-3 font-semibold text-black transition hover:scale-105">
-            View Projects
-          </button>
-
-          <button className="rounded-2xl border border-white/10 px-6 py-3 font-semibold transition hover:bg-white/10">
-            Contact Me
-          </button>
+    <section id="hero" className="hero section-shell">
+      <div className="hero-glow" aria-hidden="true" />
+      <div className="hero-grid">
+        <div className="hero-copy">
+          <div className="eyebrow"><span className="status-dot" /> Available for select projects &amp; roles</div>
+          <h1>I turn complex ideas into <span>intelligent products.</span></h1>
+          <p className="hero-lead">
+            AI &amp; Full-Stack Engineer building production-ready assistants, scalable backends, and polished web experiences—from first concept to working product.
+          </p>
+          <div className="hero-actions">
+            <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a className="button button-secondary" href="mailto:randissa7@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
+          </div>
+          <div className="hero-proof" aria-label="Core strengths">
+            <div><strong>2+</strong><span>Years building</span></div>
+            <div><strong>AI + Web</strong><span>End-to-end delivery</span></div>
+            <div><strong>Dubai</strong><span>Open to remote</span></div>
+          </div>
         </div>
+
+        <aside className="hero-card" aria-label="Engineering focus">
+          <div className="card-topline"><span>Currently focused on</span><span className="live-label">LIVE</span></div>
+          <div className="focus-icon">✦</div>
+          <h2>Useful AI, built for the real world.</h2>
+          <p>RAG pipelines, LLM integrations, event-driven services, and interfaces people actually enjoy using.</p>
+          <div className="code-window" aria-hidden="true">
+            <div className="window-dots"><i /><i /><i /></div>
+            <code><b>const</b> product = <span>await</span> build({'{'}<br />&nbsp;&nbsp;intelligence: <em>true</em>,<br />&nbsp;&nbsp;reliability: <em>true</em>,<br />&nbsp;&nbsp;experience: <em>&quot;polished&quot;</em><br />{'}'});</code>
+          </div>
+        </aside>
       </div>
     </section>
   );

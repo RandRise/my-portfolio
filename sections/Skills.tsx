@@ -1,80 +1,22 @@
 const skillCategories = [
-  {
-    title: "AI / LLMs",
-    skills: [
-      "OpenAI API",
-      "RAG (Retrieval Augmented Generation)",
-      "Prompt Engineering",
-      "LLM Integration",
-    ],
-  },
-  {
-    title: "Frontend",
-    skills: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-    ],
-  },
-  {
-    title: "Backend",
-    skills: [
-      "Node.js",
-      "Express.js",
-      "Python",
-      "RabbitMQ",
-    ],
-  },
-  {
-    title: "Integrations",
-    skills: [
-      "Stripe Payments",
-      "REST APIs",
-      "Webhooks",
-    ],
-  },
+  { number: "01", title: "AI systems", description: "Assistants that retrieve, reason, and respond with useful context.", skills: ["OpenAI API", "RAG", "LangChain", "Prompt Engineering", "Vector Search", "LoRA / QLoRA"] },
+  { number: "02", title: "Backend engineering", description: "Reliable services and integrations designed around real workflows.", skills: ["Python", "Node.js", "ASP.NET Core", "PostgreSQL", "RabbitMQ", "REST APIs"] },
+  { number: "03", title: "Product frontend", description: "Responsive interfaces that make complex products feel simple.", skills: ["React", "Next.js", "Angular", "TypeScript", "Tailwind CSS", "UX Thinking"] },
+  { number: "04", title: "Delivery & integrations", description: "The practical infrastructure that turns code into a working product.", skills: ["Docker", "GitHub Actions", "Stripe", "Webhooks", "JWT", "Entity Framework"] },
 ];
 
 export default function Skills() {
   return (
-    <section id="skills" className="px-6 py-20 text-white">
-      <div className="mx-auto max-w-6xl">
-        
-        <div className="mb-12">
-          <p className="mb-3 text-sm uppercase tracking-[0.3em] text-gray-500">
-            Technologies
-          </p>
-
-          <h2 className="text-4xl font-black md:text-5xl">
-            Skills
-          </h2>
-        </div>
-
-        <div className="grid gap-8 md:grid-cols-2">
-          {skillCategories.map((category) => (
-            <div
-              key={category.title}
-              className="rounded-2xl border border-white/10 bg-white/5 p-8"
-            >
-              <h3 className="mb-6 text-xl font-bold text-white">
-                {category.title}
-              </h3>
-
-              <div className="flex flex-wrap gap-3">
-                {category.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="rounded-full border border-white/10 bg-black/30 px-4 py-2 text-sm text-gray-300"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-
+    <section id="skills" className="section-shell skills-section">
+      <div className="section-heading"><p className="section-label">02 / Expertise</p><h2>From intelligence to <span>interface.</span></h2><p className="section-intro">A cross-functional toolkit for shipping complete, dependable products.</p></div>
+      <div className="skills-list">
+        {skillCategories.map((category) => (
+          <article className="skill-row" key={category.title}>
+            <span className="skill-number">{category.number}</span>
+            <div><h3>{category.title}</h3><p>{category.description}</p></div>
+            <div className="skill-tags">{category.skills.map((skill) => <span key={skill}>{skill}</span>)}</div>
+          </article>
+        ))}
       </div>
     </section>
   );
