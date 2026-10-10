@@ -1,7 +1,7 @@
 const values = [
-  ["01", "Product-minded", "I connect technical decisions to the business outcome and the people using the product."],
-  ["02", "Built to scale", "Clean architecture, reliable integrations, and systems that are ready to grow beyond a demo."],
-  ["03", "Clear collaboration", "Direct communication, visible progress, and thoughtful trade-offs from brief to delivery."],
+  ["01", "Content-grounded AI", "Website crawling, embeddings, and retrieval to help visitors find answers in a site's own content."],
+  ["02", "Connected backends", "OpenAI integration, RabbitMQ message handling, and conversation history in a professional .NET chatbot product."],
+  ["03", "Reviewable workflows", "An invoice-processing prototype with a review step for checking extracted details against the original PDF."],
 ];
 
 export default function About() {
@@ -9,7 +9,10 @@ export default function About() {
     <section id="about" className="section-shell about-section">
       <div className="section-heading split-heading">
         <div><p className="section-label">01 / About</p><h2>Engineering with<br /><span>purpose.</span></h2></div>
-        <p>I&apos;m Rand, an engineer who works across AI, backend, and frontend to build cohesive digital products—not disconnected pieces of technology.</p>
+        <p>I&apos;m an AI software engineer with a BSc in Software Engineering. At Nasca-Sy,
+          I progressed from an internship to an employed engineering role, contributing
+          to a .NET chatbot product. My independent and academic work explores Python
+          RAG applications, document processing, and employee-engagement software.</p>
       </div>
       <div className="value-grid">
         {values.map(([number, title, text]) => (

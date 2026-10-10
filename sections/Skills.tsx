@@ -1,14 +1,13 @@
 const skillCategories = [
-  { number: "01", title: "AI systems", description: "Assistants that retrieve, reason, and respond with useful context.", skills: ["OpenAI API", "RAG", "LangChain", "Prompt Engineering", "Vector Search", "LoRA / QLoRA"] },
-  { number: "02", title: "Backend engineering", description: "Reliable services and integrations designed around real workflows.", skills: ["Python", "Node.js", "ASP.NET Core", "PostgreSQL", "RabbitMQ", "REST APIs"] },
-  { number: "03", title: "Product frontend", description: "Responsive interfaces that make complex products feel simple.", skills: ["React", "Next.js", "Angular", "TypeScript", "Tailwind CSS", "UX Thinking"] },
-  { number: "04", title: "Delivery & integrations", description: "The practical infrastructure that turns code into a working product.", skills: ["Docker", "GitHub Actions", "Stripe", "Webhooks", "JWT", "Entity Framework"] },
+  { number: "01", title: "AI", description: "RAG and LLM applications that retrieve relevant content before generating an answer.", skills: ["Python", "OpenAI APIs", "RAG", "Embeddings", "pgvector"] },
+  { number: "02", title: "Backend", description: "Connecting AI features to existing application workflows.", skills: ["C#", ".NET", "Node.js", "PostgreSQL", "RabbitMQ", "API Integration"] },
+  { number: "03", title: "Web", description: "Website crawling, embeddable chatbots, and website-owner plans.", skills: ["React", "BeautifulSoup", "Website Chatbot Integration", "Stripe Checkout"] },
 ];
 
 export default function Skills() {
   return (
     <section id="skills" className="section-shell skills-section">
-      <div className="section-heading"><p className="section-label">02 / Expertise</p><h2>From intelligence to <span>interface.</span></h2><p className="section-intro">A cross-functional toolkit for shipping complete, dependable products.</p></div>
+      <div className="section-heading"><p className="section-label">03 / Skills</p><h2>AI features. <span>Backend foundations.</span></h2><p className="section-intro">Technologies and application features from my professional work, projects, and training.</p></div>
       <div className="skills-list">
         {skillCategories.map((category) => (
           <article className="skill-row" key={category.title}>

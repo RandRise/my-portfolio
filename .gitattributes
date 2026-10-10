@@ -1,0 +1,2 @@
+# Preserve downloadable PDFs exactly across operating systems.
+*.pdf binary
